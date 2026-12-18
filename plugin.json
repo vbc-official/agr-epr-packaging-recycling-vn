@@ -1,0 +1,17 @@
+{
+  "name": "agr-epr-packaging-recycling-vn",
+  "displayName": "Thực hiện Trách nhiệm mở rộng của nhà sản xuất (EPR) bao bì tại VN",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/agr-epr-packaging-recycling-vn",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Thực hiện Trách nhiệm mở rộng của nhà sản xuất (EPR) bao bì tại VN - doanh nghiệp sản xuất, nhập khẩu thực phẩm, đồ uống | AI Skill Nông nghiệp OCOP & ESG",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill agr-epr-packaging-recycling-vn cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho agr-epr-packaging-recycling-vn"
+  ]
+}
